@@ -30,12 +30,14 @@ public class stats {
         for (int i = 0; i < 10; i++) {
             if(min_of_numbers[i]<min){
                 min = min_of_numbers[i];
-            }
+            }   
         }
         return min;
     }
 
+
   
+  static int average
     public static void main(String[] args) {
         int set_of_numbers[] = new int[10];
         Scanner sc=new Scanner(System.in);
